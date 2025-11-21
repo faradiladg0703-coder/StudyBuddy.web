@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <title>StudyBuddy – Hafal & Pahami Tanpa Ribet</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <main class="page">
+
+  <!-- HEADER / LOGO -->
+  <header class="top-header">
+   <div class="logo-wrap">
+    <div class="logo-circle">
+     <span class="logo-emoji">🧠</span>
+    </div>
+    <div class="logo-text">
+     <div class="logo-name">StudyBuddy</div>
+     <div class="logo-tag">Teman belajarmu, bukan guru killer.</div>
+    </div>
+   </div>
+  </header>
+
+  <!-- HOME SCREEN -->
+  <section id="homeScreen" class="screen active">
+   <div class="card card-main">
+    <h1 class="hero-title">Hafal dan Pahami Materi Tanpa Ribet</h1>
+    <p class="hero-sub">
+     Tempelkan teks, biarkan kami jadi teman belajarmu.
+    </p>
+
+    <label for="materialInput" class="input-label">Teks yang ingin kamu pelajari:</label>
+    <textarea id="materialInput"
+         rows="6"
+         placeholder="Tempelkan materi pidato, teori fisika, atau ringkasan catatanmu di sini..."></textarea>
+
+    <div class="button-row center">
+     <button id="startQuizBtn" class="btn primary">
+      ✏️ Mulai Kuis
+     </button>
+     <button id="startHafalanBtn" class="btn secondary">
+      🔊 Mulai Hafalan
+     </button>
+    </div>
+
+    <p class="note-text">
+     StudyBuddy tidak menyimpan teksmu. Semua latihan terjadi di browsermu sendiri.
+    </p>
+   </div>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section id="quizScreen" class="screen">
+   <div class="card card-main">
+    <div class="screen-header">
+     <button class="btn ghost small" id="backFromQuizBtn">← Kembali</button>
+     <div class="screen-title-wrap">
+      <h2>Latihan Pemahaman</h2>
+      <p id="quizTextTitle" class="screen-sub"></p>
+     </div>
+    </div>
+
+    <div id="quizContent">
+     <!-- soal muncul di sini -->
+    </div>
+
+    <div class="quiz-footer">
+     <p id="quizFeedback" class="feedback-text"></p>
+
+     <div class="button-row">
+      <button id="nextQuestionBtn" class="btn primary">Soal Berikutnya →</button>
+      <button id="finishQuizBtn" class="btn soft">Selesai &amp; Lihat Skor</button>
+     </div>
+
+     <p id="quizScoreText" class="score-text"></p>
+    </div>
+   </div>
+  </section>
+
+  <!-- HAFALAN SCREEN -->
+  <section id="hafalanScreen" class="screen">
+   <div class="card card-main">
+    <div class="screen-header">
+     <button class="btn ghost small" id="backFromHafalanBtn">← Kembali</button>
+     <div class="screen-title-wrap">
+      <h2>Pendamping Hafalan</h2>
+      <p id="hafalanTextTitle" class="screen-sub"></p>
+     </div>
+    </div>
+
+    <div id="hafalanContent">
+     <p id="hafalanLineLabel" class="line-label"></p>
+
+     <div class="hafalan-block">
+      <p class="hafalan-original-label">Kalimat asli:</p>
+      <p id="hafalanOriginalLine" class="hafalan-original"></p>
+
+      <p class="hafalan-preview-label">Coba hafalkan:</p>
+      <p id="hafalanHiddenLine" class="hafalan-hidden">
+       (Coba sebut dari hafalan, lalu cek dengan tombol di bawah.)
+      </p>
+     </div>
+
+     <div class="button-row wrap">
+      <button id="listenLineBtn" class="btn circle" title="Dengarkan kalimat">
+       🔊
+      </button>
+      <button id="showClueBtn" class="btn soft">
+       💡 Minta Clue
+      </button>
+      <button id="showFullBtn" class="btn soft">
+       👀 Tampilkan Kalimat
+      </button>
+     </div>
+
+     <div class="button-row wrap mic-row">
+      <button id="recordLineBtn" class="btn secondary small">
+       🎙 Rekam Hafalan
+      </button>
+     </div>
+
+     <p id="hafalanClueText" class="clue-text"></p>
+     <p id="speechResultText" class="speech-result-text"></p>
+
+     <div class="button-row space-between">
+      <button id="prevLineBtn" class="btn ghost small">← Baris Sebelumnya</button>
+      <button id="nextLineBtn" class="btn primary small">Baris Berikutnya →</button>
+     </div>
+
+     <p id="hafalanProgressText" class="progress-text"></p>
+    </div>
+   </div>
+  </section>
+
+  <footer class="page-footer">
+   <p>© 2024 StudyBuddy · Prototype untuk lomba AREK AI · Dibuat dengan HTML, CSS, dan JavaScript.</p>
+  </footer>
+ </main>
+
+ <script src="script.js"></script>
+</body>
+</html>
